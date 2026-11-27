@@ -2,6 +2,27 @@ import { ProjectsInteractive } from "@/components/projects-interactive"
 
 export const projects = [
   {
+    slug: "mealcanza",
+    tag: "UX/UI · Aplicación web",
+    title: "MeAlcanza",
+    description:
+      "Aplicación para planificar compras con un presupuesto, organizar gastos por categorías y registrar precios escaneándolos con la cámara.",
+    image: "/mealcanza.svg",
+    liveUrl: "https://mealcanza-app.vercel.app",
+    challenge:
+      "Al hacer compras, puede ser difícil controlar cuánto queda del presupuesto y registrar el precio de cada producto sin interrumpir el recorrido.",
+    solution:
+      "Diseñé una experiencia para definir un presupuesto por compra, organizar gastos por categorías, consultar tasas BCV de referencia y agregar productos escaneando precios con la cámara o desde una foto.",
+    result:
+      "La aplicación reúne presupuesto, tasas de referencia y captura de precios en un mismo flujo para facilitar el seguimiento de gastos durante las compras.",
+    process: [
+      "Definición del flujo para iniciar una compra y establecer su presupuesto",
+      "Organización de gastos mediante categorías",
+      "Integración de tasas de referencia del BCV",
+      "Diseño del flujo para capturar precios con la cámara o desde una foto",
+    ],
+  },
+  {
     slug: "nauti-flow",
     tag: "UX/UI · Producto digital",
     title: "Nauti Flow",

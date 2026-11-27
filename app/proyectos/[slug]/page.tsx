@@ -10,6 +10,18 @@ const projectCopyEn: Record<string, {
   result: string
   process: string[]
 }> = {
+  mealcanza: {
+    tag: "UX/UI · Web app",
+    challenge: "It can be difficult to track how much budget is left and record each product's price while shopping.",
+    solution: "I designed an experience for setting a budget per purchase, organizing expenses by category, checking BCV reference rates, and adding products by scanning prices with the camera or from a photo.",
+    result: "The app brings budgets, reference rates, and price capture into one flow to make it easier to track spending while shopping.",
+    process: [
+      "Defining the flow for starting a purchase and setting its budget",
+      "Organizing expenses by category",
+      "Integrating BCV reference rates",
+      "Designing camera and photo-based price capture",
+    ],
+  },
   "nauti-flow": {
     tag: "UX/UI · Digital product",
     challenge: "Boat tours in the Delta are fragmented. Tourists struggle to find reliable options and check availability, while agencies need to organize requests and verify operators and vessels.",

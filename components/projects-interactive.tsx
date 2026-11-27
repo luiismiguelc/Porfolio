@@ -3,6 +3,11 @@
 import { useLanguage } from "@/components/language-provider"
 
 const projectCopyEn: Record<string, { tag: string; title: string; description: string }> = {
+  mealcanza: {
+    tag: "UX/UI · Web app",
+    title: "MeAlcanza",
+    description: "An app for planning purchases with a budget, organizing expenses by category, and recording prices with the camera.",
+  },
   "nauti-flow": {
     tag: "UX/UI · Digital product",
     title: "Nauti Flow",
