@@ -10,6 +10,18 @@ const projectCopyEn: Record<string, {
   result: string
   process: string[]
 }> = {
+  "nauti-flow": {
+    tag: "UX/UI · Digital product",
+    challenge: "Boat tours in the Delta are fragmented. Tourists struggle to find reliable options and check availability, while agencies need to organize requests and verify operators and vessels.",
+    solution: "I designed an agency management platform with a registration portal for boat operators and vessels, document verification, and a search tool to assign trips by availability, capacity, and area. I also created the design system and product screens, including WhatsApp contact and post-trip review flows.",
+    result: "The design system and screens define a consistent experience for managing boat operators, vessels, and trips, while incorporating reviews to help build trust.",
+    process: [
+      "Analyzing local transport and the needs of tourists, boat operators, and agencies",
+      "Defining registration for operators, vessels, and required documents",
+      "Designing verification, search, and trip-assignment flows",
+      "Creating the design system and designing the product screens",
+    ],
+  },
   "binance-web": {
     tag: "UX/UI · Web",
     challenge: "Many people in Latin America look for ways to protect the value of their money. Binance offers an option through USDT, but the extensive information architecture and complex platform made the process confusing and difficult to navigate.",
@@ -127,20 +139,46 @@ export default async function ProjectDetailPage({
           />
         </div>
 
-        {project.prototypeUrl ? (
-          <div className="mt-6 flex justify-center md:justify-start">
-            <a
-              href={project.prototypeUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-primary-foreground px-5 py-3 text-sm font-bold text-primary transition-transform hover:-translate-y-0.5"
-            >
-              <LocalizedText
-                es={project.slug === "aura-velas" ? "Ver sitio web" : "Ver prototipo"}
-                en={project.slug === "aura-velas" ? "View website" : "View prototype"}
-              />
-              <span aria-hidden="true">→</span>
-            </a>
+        {project.liveUrl || project.prototypeUrl ? (
+          <div className="mt-6 flex flex-wrap justify-center gap-3 md:justify-start">
+            {project.liveUrl ? (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full bg-primary-foreground px-5 py-3 text-sm font-bold text-primary transition-transform hover:-translate-y-0.5"
+              >
+                <LocalizedText es="Ver página en vivo" en="View live page" />
+                <span aria-hidden="true">↗</span>
+              </a>
+            ) : null}
+
+            {project.prototypeUrl ? (
+              <a
+                href={project.prototypeUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/50 px-5 py-3 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary-foreground hover:text-primary"
+              >
+                <LocalizedText
+                  es={
+                    project.slug === "aura-velas"
+                      ? "Ver sitio web"
+                      : project.slug === "nauti-flow"
+                        ? "Ver sistema de diseño y pantallas"
+                        : "Ver prototipo"
+                  }
+                  en={
+                    project.slug === "aura-velas"
+                      ? "View website"
+                      : project.slug === "nauti-flow"
+                        ? "View design system & screens"
+                        : "View prototype"
+                  }
+                />
+                <span aria-hidden="true">→</span>
+              </a>
+            ) : null}
           </div>
         ) : null}
 

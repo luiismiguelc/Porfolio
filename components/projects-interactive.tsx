@@ -3,6 +3,11 @@
 import { useLanguage } from "@/components/language-provider"
 
 const projectCopyEn: Record<string, { tag: string; title: string; description: string }> = {
+  "nauti-flow": {
+    tag: "UX/UI · Digital product",
+    title: "Nauti Flow",
+    description: "A platform connecting tourists with verified boat operators in the Tigre Delta, including a design system and product screens.",
+  },
   "binance-web": {
     tag: "UX/UI · Web",
     title: "Binance Web",

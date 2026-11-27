@@ -2,6 +2,29 @@ import { ProjectsInteractive } from "@/components/projects-interactive"
 
 export const projects = [
   {
+    slug: "nauti-flow",
+    tag: "UX/UI · Producto digital",
+    title: "Nauti Flow",
+    description:
+      "Diseño de una plataforma para conectar a turistas con lancheros verificados en el Delta de Tigre. Incluye un sistema de diseño y las pantallas del producto.",
+    image: "/nauti-flow.png",
+    liveUrl: "https://nautiflow.duckdns.org",
+    prototypeUrl:
+      "https://www.figma.com/design/QKbkwWS6Rj8bnwMGNCbi4T/NautiFlow---Design-System?node-id=739-698&t=aYIfFRy5UXiK34Hq-1",
+    challenge:
+      "La oferta de paseos en lancha en el Delta está muy fragmentada. A los turistas les cuesta encontrar opciones confiables y conocer la disponibilidad, mientras que las agencias necesitan organizar solicitudes y verificar conductores y embarcaciones.",
+    solution:
+      "Diseñé una plataforma de gestión para agencias con un portal de registro de lancheros y embarcaciones, verificación de documentación y un buscador para asignar viajes según disponibilidad, capacidad y zona. También creé el sistema de diseño y las pantallas del producto, incluyendo los flujos de contacto por WhatsApp y reseñas después del viaje.",
+    result:
+      "El sistema de diseño y las pantallas definen una experiencia coherente para gestionar lancheros, embarcaciones y viajes, e incorporar reseñas para ayudar a construir confianza.",
+    process: [
+      "Análisis del contexto de transporte y de las necesidades de turistas, lancheros y agencias",
+      "Definición del registro de lancheros, embarcaciones y documentación",
+      "Diseño de los flujos de verificación, búsqueda y asignación de viajes",
+      "Creación del sistema de diseño y diseño de las pantallas del producto",
+    ],
+  },
+  {
     slug: "binance-web",
     tag: "UX/UI · Web",
     title: "Binance Web",
